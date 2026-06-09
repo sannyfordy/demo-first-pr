@@ -2,7 +2,7 @@
 
 A small demo project.
 
-## Instalation
+## Installation
 
 Run the following to get started:
 
@@ -11,8 +11,8 @@ npm install
 npm start
 ```
 
-## Fetures
+## Features
 
-- Fast and lightwieght
+- Fast and lightweight
 - Easy to use
-- Well documentd
+- Well documented
